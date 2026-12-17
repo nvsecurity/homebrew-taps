@@ -5,20 +5,20 @@
 class Nightvision < Formula
   desc "nightvision CLI allows you to start security scans of web apps as part of your development cycle"
   homepage "https://github.com/NimblerSecurity/cli"
-  version "0.34.0"
+  version "0.35.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://downloads.nightvision.net/binaries/0.34.0/nightvision_0.34.0_darwin_amd64.tar.gz"
-      sha256 "5c64de6fd22869f98efd0b8ceedf4ef59669fd764b00d62d8e46144f6b31caaa"
+      url "https://downloads.nightvision.net/binaries/0.35.0/nightvision_0.35.0_darwin_amd64.tar.gz"
+      sha256 "0ca80b7c0b3449fc23b79ea19288279339d75ae977dc064de3ed33a2d0499314"
 
       define_method(:install) do
         bin.install "nightvision"
       end
     end
     if Hardware::CPU.arm?
-      url "https://downloads.nightvision.net/binaries/0.34.0/nightvision_0.34.0_darwin_arm64.tar.gz"
-      sha256 "3c6fb2034344efcf1e0b4e0e3561c17c1361b77a4e63eb07aa55f393fad01a4a"
+      url "https://downloads.nightvision.net/binaries/0.35.0/nightvision_0.35.0_darwin_arm64.tar.gz"
+      sha256 "8cf7550ea7186b461c89b86ab971e0cb4062890738099d6adecb11932db9d6be"
 
       define_method(:install) do
         bin.install "nightvision"
@@ -28,15 +28,15 @@ class Nightvision < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://downloads.nightvision.net/binaries/0.34.0/nightvision_0.34.0_linux_amd64.tar.gz"
-      sha256 "b21088998751d043c500e05946f6863ec8ac68174209e88b7e35ef412194ab80"
+      url "https://downloads.nightvision.net/binaries/0.35.0/nightvision_0.35.0_linux_amd64.tar.gz"
+      sha256 "4ab8cc9e0c922743e5933a009685ee9204f7ff6678b4b6ef036f437ad460cb93"
       define_method(:install) do
         bin.install "nightvision"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://downloads.nightvision.net/binaries/0.34.0/nightvision_0.34.0_linux_arm64.tar.gz"
-      sha256 "5fcce485c74c9b2610d23927a610acd20c2e77ba7a9984075a8a47f3278efd7b"
+      url "https://downloads.nightvision.net/binaries/0.35.0/nightvision_0.35.0_linux_arm64.tar.gz"
+      sha256 "88507840b8cb4c5e62076654c3b10f53cda705d317188dd969d8abf913a3f40b"
       define_method(:install) do
         bin.install "nightvision"
       end
